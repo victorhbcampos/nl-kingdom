@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reino dos Países Baixos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="popularTabela1();popularTabela2();popularTabela3()">
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Royal_coat_of_arms_of_the_Netherlands.svg" alt="Brasão de armas do Reino dos Países Baixos" id="img-logo">
+        <h1>Reino dos Países Baixos</h1>
+    </header>
+
+    <main>
+        <h2>Introdução</h2>
+        <p>O Reino dos Países Baixos foi formalmente estabelecido em 1815 pelo Congresso de Viena, surgindo como um Estado unificado sob o reinado de Guilherme I para servir de barreira estratégica contra a França após as Guerras Napoleônicas. Embora tenha enfrentado a fragmentação com a independência da Bélgica em 1830, o reino passou por uma transformação política fundamental em 1848, quando uma nova Constituição, redigida por Johan Rudolf Thorbecke, limitou os poderes do monarca e lançou as bases para a monarquia constitucional e parlamentar que vigora até hoje.</p>
+        <p>Esse sistema evoluiu para uma estrutura democrática sólida, que atualmente integra de forma autônoma o território europeu e as nações constituintes do Caribe (Aruba, Curaçao e São Martinho) sob a mesma coroa — que se unem para gerir assuntos comuns de Estado, como defesa, relações exteriores e nacionalidade. Enquanto o território europeu inclui também os "municípios especiais" de Bonaire, Santo Eustáquio e Saba, a estrutura do Reino garante que cada uma das quatro nações possua seu próprio governo e parlamento, compartilhando o Rei Guilherme Alexandre como chefe de Estado simbólico e um Conselho de Ministros para decisões que afetam toda a união.</p>
+
+        <h2>Províncias do Países Baixos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Bandeira</th>
+                    <th>Nome Original</th>
+                    <th>Nome em Português</th>
+                    <th>Capital</th>
+                    <th>Cidade mais populosa</th>
+                    <th>População</th>
+                </tr>
+            </thead>
+            <tbody id="corpo-tabela-1"></tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="5">Total</td>
+                    <td id="total-1" class="total">X</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Mapa das Províncias</h2>
+        <section id="mapas">
+            <img src="img/nl_provinces_capitals.jpg" alt="Mapa das Províncias" class="mapa-img">
+            <img src="img/12_nl_provinces.jpg" alt="Mapa com as Bandeiras da Províncias" class="mapa-img">
+        </section>
+
+        <h2>Países Baixos Caribenhos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Bandeira</th>
+                    <th>Nome Original</th>
+                    <th>Nome em Português</th>
+                    <th>Capital</th>
+                    <th>População</th>
+                </tr>
+            </thead>
+            <tbody id="corpo-tabela-2"></tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total</td>
+                    <td id="total-2" class="total">X</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Países Constituintes (Caribe)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Bandeira</th>
+                    <th>Nome Original</th>
+                    <th>Nome em Português</th>
+                    <th>Capital</th>
+                    <th>População</th>
+                </tr>
+            </thead>
+            <tbody id="corpo-tabela-3"></tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total</td>
+                    <td id="total-3" class="total">X</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Reino dos Países Baixos</p>
+    </footer>
+    <script src="db/db_nl_provinces.js"></script>
+    <script src="db/db_nl_caribbean.js"></script>
+    <script src="db/db_nl_countries.js"></script>
+    <script src="scripts/data_app.js"></script>
+</body>
+</html>

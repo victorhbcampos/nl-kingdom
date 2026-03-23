@@ -1,0 +1,139 @@
+/* Importação de fontes modernas */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Cores de Identidade */
+    --orange-national: #FF4F00; /* O vibrante Oranje */
+    --delft-blue: #002147;     /* Azul profundo das porcelanas de Delft */
+    --flag-red: #AE1C28;       /* O vermelho clássico da bandeira */
+    
+    /* Cores de Interface */
+    --bg-light: #F8F9FA;       /* Fundo quase branco, limpo */
+    --text-main: #1A1A1A;      /* Cinza quase preto para leitura confortável */
+    --text-muted: #595959;     /* Para informações secundárias */
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#img-logo {
+    width: 200px;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--delft-blue);
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    border-left: 8px solid var(--orange-national);
+    padding-left: 15px;
+    margin: 30px 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+}
+
+main > p {
+    text-align: justify;
+    margin: 10px 0;
+}
+
+#mapas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+
+.mapa-img {
+    width: 400px;
+}
+
+/* Estilização da Tabela Estilo "Dutch Modern" */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background-color: var(--delft-blue);
+    color: var(--white);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr, .total {
+    text-align: center;
+}
+
+.bandeira {
+    width: 100px;
+}
+
+/* Efeito Hover com o Laranja Nacional */
+table > tbody > tr:hover {
+    background-color: rgba(255, 81, 0, 0.15);
+    transition: background 0.3s ease;
+}
+
+/* Badge de População */
+.pop-badge {
+    background: #EEE;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+footer {
+    background-color: var(--orange-national);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+footer > p {
+    font-size: 1.15em;
+}
